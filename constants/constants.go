@@ -6,7 +6,7 @@ import (
 )
 
 const (
-	Version                   = "1.0.3609.35"
+	Version                   = "1.0.4036.98"
 	VarDir                    = "/var/lib/pritunl_link"
 	LogPath                   = "/var/log/pritunl_link.log"
 	ConfPath                  = "/etc/pritunl_link.json"
