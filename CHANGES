@@ -1,6 +1,10 @@
 pritunl-link changelog
 ======================
 
+<%= version %>
+
+Update libraries
+
 Version 1.0.3609.35 2025-10-11
 ------------------------------
 
